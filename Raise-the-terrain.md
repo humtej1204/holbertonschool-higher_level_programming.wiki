@@ -29,8 +29,10 @@ It is your responsibility to request a review for this project from a peer befor
 > #advanced
 ### Isometric projection
 The following image is the isometric projection of a grid:
+
 ![asd](https://holbertonintranet.s3.amazonaws.com/uploads/medias/2020/9/10a0e33273cfd07850f6d91ead6bce73dfc6b32b.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOU5BHMTQX4%2F20220104%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220104T030803Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=64416a5935a23f7e4f4a7b21e0f7ea39a34dfd7c567969ca175042443f3549e9)
 Given the following altitudes,
+
 ```
 120 60 40 60 20 -20 -80 -120
 40 20 30 30 -10 -40 -90 -110
