@@ -29,7 +29,7 @@ It is your responsibility to request a review for this project from a peer befor
 > #advanced
 ### Isometric projection
 The following image is the isometric projection of a grid:
-![](https://holbertonintranet.s3.amazonaws.com/uploads/medias/2020/9/10a0e33273cfd07850f6d91ead6bce73dfc6b32b.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOU5BHMTQX4%2F20220104%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220104T030803Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=64416a5935a23f7e4f4a7b21e0f7ea39a34dfd7c567969ca175042443f3549e9)
+![asd](https://holbertonintranet.s3.amazonaws.com/uploads/medias/2020/9/10a0e33273cfd07850f6d91ead6bce73dfc6b32b.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOU5BHMTQX4%2F20220104%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220104T030803Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=64416a5935a23f7e4f4a7b21e0f7ea39a34dfd7c567969ca175042443f3549e9)
 Given the following altitudes,
 ```
 120 60 40 60 20 -20 -80 -120
@@ -42,10 +42,10 @@ Given the following altitudes,
 30 24 24 22 20 18 14 16
 ```
 the grid should look like this:
-![](https://holbertonintranet.s3.amazonaws.com/uploads/medias/2020/9/a7111e7e11bd23c0b66e79f97f32d879e89dcff5.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOU5BHMTQX4%2F20220104%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220104T030803Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=02a925501e68fe46411f6f9010fdb271076f9a0b0076ddc0cd7be7e04f5f2ae3)
+![asd](https://holbertonintranet.s3.amazonaws.com/uploads/medias/2020/9/a7111e7e11bd23c0b66e79f97f32d879e89dcff5.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOU5BHMTQX4%2F20220104%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220104T030803Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=02a925501e68fe46411f6f9010fdb271076f9a0b0076ddc0cd7be7e04f5f2ae3)
 ### Maths
 To draw a grid using isometric projection, you’ll need to convert 3D coordinates (coordinates in the real world) to 2D coordinates (coordinates on the screen), as follows:
-![](https://holbertonintranet.s3.amazonaws.com/uploads/medias/2020/9/e07c3b1a34523b467eec5235b646194617354b42.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOU5BHMTQX4%2F20220104%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220104T030803Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=d319f5fdf9937076b5e2cc478a9d2c2062deeca862941ddcaf09e5145416c6eb)
+![asd](https://holbertonintranet.s3.amazonaws.com/uploads/medias/2020/9/e07c3b1a34523b467eec5235b646194617354b42.png?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=AKIARDDGGGOU5BHMTQX4%2F20220104%2Fus-east-1%2Fs3%2Faws4_request&X-Amz-Date=20220104T030803Z&X-Amz-Expires=86400&X-Amz-SignedHeaders=host&X-Amz-Signature=d319f5fdf9937076b5e2cc478a9d2c2062deeca862941ddcaf09e5145416c6eb)
 
 You can choose to incline your grid as much as you want.
 ```
