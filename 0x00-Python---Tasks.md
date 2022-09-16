@@ -88,17 +88,20 @@ guillaume@ubuntu:~/py/0x00$
 * Directory: `0x00-python-hello_world`
 * File: `4-print_float.py`
 ***
-#5. Print string
+# 5. Print string
 
 > Complete this source code in order to print 3 times a string stored in the variable `str`, followed by its first 9 characters.
 
 You can find the source code [here](https://github.com/holbertonschool/0x00.py/blob/master/5-print_string.py)
+
 The output of the program should be:
 * 3 times the value of `str`
 * followed by a new line
 * followed by the 9 first characters of `str`
 * followed by a new line
+
 You are not allowed to use any loops or conditional statement
+
 Your program should be maximum 5 lines long
 ```
 guillaume@ubuntu:~/py/0x00$ ./5-print_string.py 
@@ -116,9 +119,9 @@ guillaume@ubuntu:~/py/0x00$
 > Complete this source code to print `Welcome to Holberton School!`
 
 You can find the source code [here](https://github.com/holbertonschool/0x00.py/blob/master/6-concat.py)
-You are not allowed to use any loops or conditional statements.
-You have to use the variables `str1` and `str2` in your new line of code
-Your program should be exactly 5 lines long
+* You are not allowed to use any loops or conditional statements.
+* You have to use the variables `str1` and `str2` in your new line of code
+* Your program should be exactly 5 lines long
 ```
 guillaume@ubuntu:~/py/0x00$ ./6-concat.py
 Welcome to Holberton School!
@@ -136,11 +139,13 @@ guillaume@ubuntu:~/py/0x00$
 > Complete this source code
 
 You can find the source code [here](https://github.com/holbertonschool/0x00.py/blob/master/7-edges.py)
+
 You are not allowed to use any loops or conditional statements
+
 Your program should be exactly 8 lines long
-`word_first_3` should contain the first 3 letters of the variable `word`
-`word_last_2` should contain the last 2 letters of the variable `word`
-`middle_word` should contain the value of the variable `word` without the first and last letters
+* `word_first_3` should contain the first 3 letters of the variable `word`
+* `word_last_2` should contain the last 2 letters of the variable `word`
+* `middle_word` should contain the value of the variable `word` without the first and last letters
 ```
 guillaume@ubuntu:~/py/0x00$ ./7-edges.py
 First 3 letters: Hol
@@ -160,10 +165,10 @@ guillaume@ubuntu:~/py/0x00$
 > Complete this source code to print `object-oriented programming with Python`, followed by a new line.
 
 You can find the source code [here](https://github.com/holbertonschool/0x00.py/blob/master/8-concat_edges.py)
-You are not allowed to use any loops or conditional statements
-Your program should be exactly 5 lines long
-You are not allowed to create new variables
-You are not allowed to use string literals
+* You are not allowed to use any loops or conditional statements
+* Your program should be exactly 5 lines long
+* You are not allowed to create new variables
+* You are not allowed to use string literals
 ```
 guillaume@ubuntu:~/py/0x00$ ./8-concat_edges.py
 object-oriented programming with Python
@@ -400,10 +405,10 @@ carrie@ubuntu:~/0x00$
 
 > Write a Python script that prints exactly `and that piece of art is useful - Dora Korpar, 2015-10-19`, followed by a new line.
 
-Use the function `write` from the `sys` module
-You are not allowed to use `print`
-Your script should print to `stderr`
-Your script should exit with the status code `1`
+* Use the function `write` from the `sys` module
+* You are not allowed to use `print`
+* Your script should print to `stderr`
+* Your script should exit with the status code `1`
 ```
 guillaume@ubuntu:~/py/0x00$ ./100-write.py
 and that piece of art is useful - Dora Korpar, 2015-10-19
